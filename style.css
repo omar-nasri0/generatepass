@@ -1,0 +1,65 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+       position: relative;
+       overflow: hidden
+}
+main{
+    width: 40%;
+    height: 20%;
+    background-color: rgba(219, 123, 169, 0.661);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    padding: 15px;
+ 
+}
+main .output{
+    display: flex;
+    padding: 5px;
+    border: 1px black solid;
+    width: 100%;
+    justify-content: space-between;
+    cursor: pointer;
+}
+main .output p.create{
+    color: rgba(90, 88, 88, 0.848);
+}
+main .output p.copy{
+    cursor: copy;
+}
+button{
+    padding: 8px 15px;
+    background-color: black;
+    color: white;
+    border: 0px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.not{
+    width: 20%;
+    height: 10%;
+    background-color: rgba(187, 237, 114, 0.877);
+    border-radius: 15px;
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+.active{
+    right: -500px;
+    ;
+}
